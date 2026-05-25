@@ -1,0 +1,824 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* =====================Start Nav Bar=====================*/
+.navbar{
+width: 100%;
+height: 55px;
+background-color:#212121;
+position: fixed;
+z-index: 1000;
+border-radius: 10px 10px 0 0;
+opacity: 0.8;
+}   
+.navbar .containar-nav{
+    width: 96%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+#logo1{
+    color: white;
+    font-size: 25px;
+    margin-right: 10px;
+}
+.search{
+    width: 300px;
+    height: 30px;
+    border-radius: 15px;
+    border: none;
+    padding-left: 10px;
+    position: relative;
+}
+#logo2{
+    color: black;
+    font-size: 17px;
+    position: absolute;
+    margin-left: 50px;
+}
+.navbar .containar-nav ul{
+list-style: none;
+margin-left: auto;
+font-weight: bold;
+}
+.navbar .containar-nav ul li{
+    display: inline-block;
+    margin-left: 10px;
+}
+.navbar .containar-nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    margin-right: 12px;
+    position: relative;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-menu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background:rgb(255, 255, 255);
+    list-style: none;
+    padding: 10px;
+    display: none;
+    border-radius: 8px;
+    width: 160px;
+    height: 90px;
+
+}
+.navbar .containar-nav ul .dropdown-menu li a{
+    color: black;
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+.navbar .containar-nav ul li a::after{
+    content: "";
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(166, 171, 156);
+    position: absolute;
+    transition: 0.3s ;
+}
+.navbar .containar-nav ul li a:hover::after{
+    width: 100%;
+}
+/*=====================End Nav Bar===================== */
+/* =====================Start First Section=====================*/
+.first-section{
+    width: 100%;
+    height: 100vh;
+    background: url('../Photo/1.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.first-section .overlay-first-section{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+.parent-first-section{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    color: white;
+    text-align: center;
+    z-index: 10;
+}
+.parent-first-section h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+.parent-first-section p{
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: rgb(208, 206, 206);
+}
+.btn1,.btn2{
+    padding: 10px 20px;
+    background-color: #6b45cb;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    border: none;
+    font-size: 18px;
+    margin-left: 20px;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+}
+.btn1{
+    background-color: white;
+    color: black;
+}
+.btn1:hover,.btn2:hover{
+opacity: 0.5;
+}
+/*=====================End First Section===================== */
+/*=====================Start second Section===================== */
+.Main-title{
+    text-align: center;
+    margin-top: 70px;
+    font-weight: bold;
+    font-size: 40px;
+}
+.line{
+    background-color:rgb(92, 17, 191) ;
+    height: 3px;
+    width: 100px;
+    margin: auto;
+    margin-top: 10px;
+}
+.second-section,.third-section,.Fourth-section,.Fifth-section,.sixth-section,.Eighth-section,.Seventh-section,.Ninth-section,.tenth-section{
+    width: 100%;
+    height: 100vh;
+}
+.containar-section{
+    width: 85%;
+    height: 100%;
+    margin: auto;
+}
+.parent-second-section{
+    text-align: center;
+}
+.div1-second-section,
+.div2-second-section,
+.div3-second-section{
+    border: 1px solid black;
+    width: 295px;
+    height: 210px;
+    margin-top: 70px;
+    border-radius: 20px;
+    text-align: center;
+    display: inline-block;
+    margin-left: 90px;
+    position:relative;
+}
+.div1-second-section{
+    margin-left: 0;
+}
+.logo{
+    font-size: 25px;
+    color: #4b1a8f;
+    margin-top: 5px;
+}
+.title{
+    margin-top: 20px;
+    font-size: 27px;
+    font-weight: bold;
+     position: relative;
+    z-index: 2;
+}
+.description{
+    margin-top: 20px;
+    color: rgb(173, 161, 161);
+     position: relative;
+    z-index: 2;
+    font-size: 16px;
+}
+.read-more{
+    margin-top: 20px;
+    color: rgb(5, 5, 184);
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+.div1-second-section::after,
+.div2-second-section::after,
+.div3-second-section::after{
+content: "";
+width: 0;
+height: 0;
+top: 0;
+left: 0;
+background-color: rgba(75, 26, 143, 0.2);
+position: absolute;
+border-radius: 20px;
+transition: 0.4s;
+}
+.div1-second-section:hover::after,
+.div2-second-section:hover::after,
+.div3-second-section:hover::after{
+width: 100%;
+height: 100%;
+}
+.div1-second-section:hover .title,
+.div2-second-section:hover .title,
+.div3-second-section:hover .title{
+color:white;
+transition: 0.3s;
+}
+.div1-second-section:hover .description,
+.div2-second-section:hover .description,
+.div3-second-section:hover .description{
+color:black;
+transition: 0.3s;
+}
+/*=====================end second Section===================== */
+/*=====================Start third Section===================== */
+.third-section{
+    background-color: rgb(236, 235, 244);
+}
+.parent-third-section {
+    width: 100%;
+    text-align: center; 
+}
+.card{
+    display: inline-block;
+    width: 260px;
+    height: 200px;
+    border: 1px solid black;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    margin-top: 70px;
+    margin-left: 10px; 
+    margin-right: 10px;
+    border-radius: 10px;
+    position: relative;
+ }
+.title-third{
+    color: rgb(183, 179, 179);
+    font-size: 30px;
+}
+.description-third{
+    color: white;
+}
+.l1{
+    margin-top: 30px;
+    margin-left: 11px;
+    font-size: 25px;
+    width: 45px;
+    height: 26px;
+    background-color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+}
+.overlay-third-section{
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    position:absolute;
+}
+.contant{
+    opacity: 0;
+    transition: 0.3s;
+}
+.card:hover .contant{
+   opacity: 1;
+}
+/* =====================Start Fourth Section=====================   */
+.parent-Fourth-section {
+    width: 1020px;
+    margin: auto;
+}
+.row{
+overflow: hidden;
+margin-bottom: 40px;
+}
+.offer-section {
+    float: left;
+    width: 300px;
+    height: 200px;
+    vertical-align: top;
+    border: 1px solid #6c63ff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+    background-color: #f9f9f9;
+    margin: 20px;
+    margin-top: 70px;
+    position: relative;
+}
+.description2{
+    word-spacing: 2px;
+    font-weight: bold;
+    margin-left: 45px;
+    margin-top: 35px;
+}
+.offer-section::after{
+    content: "";
+    width: 0;
+    height: 0px;
+    top: 0;
+    left: 0;
+    background-color: rgba(19, 19, 164, 0.2);
+    position: absolute;
+    transition: 0.3s ;
+}
+.offer-section:hover::after{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+.title4{
+    font-size: 28px;
+    margin-left: 45px;
+    margin-top: -28px;
+}
+.offer-section:hover .logo3,.offer-section:hover .title4{
+color: rgb(3, 3, 193);
+    transition: 0.3s ;
+}
+.offer-section:hover .description2{
+color: black;
+transition: 0.3s ;
+}
+/* =====================end Fourth Section=====================   */
+/* =====================Start Fifth Section=====================   */
+.Fifth-section{
+padding: 190px 0;
+position: relative;
+}
+.img-Fifth {
+    background-image: url(../Photo/8.jpg);
+    background-position: center;
+    background-size: contain;
+    text-align: center;
+    float: right;
+    width: 300px;
+    height: 400px;
+    border-radius: 15px;
+    padding-top: 400px;
+    text-align: center;
+    position: relative;
+}
+.contant2 {
+    float: left;
+    width: 60%;
+    text-align: left;
+    font-size: 13PX;
+}
+.Main-title2{
+    margin-left: 0;
+    padding-left: 0;
+    font-size: 40px;
+}
+.line2{
+    margin-left: 0;
+    padding-left: 0;
+}
+.description2{
+    color: black;
+    margin-left: 0;
+    padding-left: 0
+}
+.description3{
+font-size: 17px;
+margin-left: 0;
+padding-left: 0;
+}
+.logo-Fifth {
+    color: #6c63ff;
+    margin-right: 10px;
+    font-size: 12px;
+}
+.one,.point{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: rgb(153, 148, 148);
+    display: inline-block;
+    margin: 10px 5px 0;
+}
+.one{
+    background-color: #6c63ff;
+}
+.point:hover{
+    background-color: #6c63ff;
+}
+.overlay-Fifth {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 15px;
+    pointer-events: none;
+}
+/* =====================end Fifth Section=====================   */
+/* =====================Start Sixth Section=====================  */
+.Sixth-section{
+ width: 100%;
+    height: 350px;
+    background-image: url(../Photo/12.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+.contant-Sixth{
+    text-decoration: none;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    font-size: x-large;
+}
+.contant-Sixth li{
+    display: inline-block;
+    text-decoration: none;
+margin-left: 70px;
+}
+.color-Sixth{
+    color: white;
+    font-size: 17px;
+}
+/* =====================end Sixth Section=====================   */
+/* =====================Start Seventh Section=====================  */
+.div1-Seventh-section{
+    width: 300px;
+    height: 380px;
+    border: 1px solid rgb(8, 8, 162);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    float: left;
+    margin-left: 40px;
+}
+.parent-Seventh-section{
+    overflow: hidden;
+}
+.circle{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 1px solid rgb(8, 8, 162);
+    margin: auto;
+    margin-top: 20px;
+}
+.circle-con{
+    margin-top: 5px;
+}
+.pragref-Seventh{
+    font-weight: bold;
+    margin-top: 30px;
+}
+.button-Seventh{
+    width: 170px;
+    height: 35px;
+    border: 2px solid rgb(8, 8, 162) ;
+    border-radius: 10px;
+    background-color: rgb(239, 239, 239);
+    margin-top: 50px;
+}
+.parent-Seventh-section ,.parent-Ninth-section{
+    width: 1030px;
+    margin: 70px auto;
+}
+.div1-Seventh-section::after{
+    content: "";
+    width: 100%;
+    height: 0px;
+    top: 0;
+    left: 0;
+    background-color: rgba(19, 19, 164, 0.2);
+    position: absolute;
+    transition: 0.5s ;
+    border-radius: 10px;
+}
+.div1-Seventh-section:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.div1-Seventh-section:hover .circle{
+    border: 3px solid rgb(8, 8, 162);
+}
+.div1-Seventh-section:hover .pragref-Seventh2{
+    color:rgb(8, 8, 162) ;
+    transition: 0.3s ;
+}
+/* =====================end Seventh Section=====================  */
+/* =====================Start Eighth Section=====================  */
+.Eighth-section{
+    width: 100%;
+    height: 350px;
+    background-image: url(../Photo/9.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+.perant-Eighth{
+    width: 800px;
+    margin: 0 auto;
+    overflow: hidden; 
+    position: absolute; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.person1,.person2{
+    border: 1px solid rgb(139, 15, 15);
+    height: 160px;
+    width: 355px;
+    float: left;
+    margin-left: 40px;
+    border: none;
+}
+.photo-Eighth1,.photo-Eighth2{
+    background-image: url(../Photo/10.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.photo-Eighth2{
+    background-image: url(../Photo/11.jpg);
+}
+.contant-Eighth{
+    margin-left: 100px;
+    margin-top: -40px;
+}
+.contant-Eighth2{
+margin-top: 60px;
+margin-left: 10px;
+}
+.Eighth1{
+    font-size: 16px;
+    font-weight: bolder;
+    color: rgb(16, 16, 241);
+}
+.Eighth2{
+    font-size: 24px;
+    font-weight: bolder;
+    color: white;
+}
+.Eighth3{
+    letter-spacing: 1px;
+    color: rgb(195, 191, 191);
+    font-weight: bold;
+}
+/* =====================end Eighth Section=====================  */
+/* =====================Start Ninth Section=====================   */
+.div1-Ninth-section{
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgb(8, 8, 162);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    float: left;
+    margin-left: 40px;
+    margin-top: 50px;
+    background-color: rgb(239, 239, 238);
+}
+.parent-Ninth-section{
+    overflow: hidden;
+}
+.div1-Ninth-section::after{
+    content: "";
+    width: 100%;
+    height: 0px;
+    top: 0;
+    left: 0;
+    background-color: rgba(19, 19, 164, 0.2);
+    position: absolute;
+    transition: 0.3s ;
+    border-radius: 10px;
+    z-index: 1;
+}
+.div1-Ninth-section:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.Ninth-photo1,.Ninth-photo2,.Ninth-photo3,.tenth-photo1,.tenth-photo2,.tenth-photo3{
+    width: 75%;
+    height: 150px;
+    background-image: url(../Photo/13.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 40px;
+    margin-left: 13%;
+    border: 1px solid rgb(8, 8, 162);
+    border:none;
+}
+.Ninth-photo2{
+    background-image: url(../Photo/14.jpg);
+}
+.Ninth-photo3{
+    background-image: url(../Photo/15.jpg);
+}
+.logo-Ninth{
+    width: 28px;
+    height: 2px;
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.con-logo-Ninth{
+    float: right;
+    width: 30px;  
+    background-color:rgb(12, 12, 176) ;
+    visibility: hidden;
+}
+.div1-Ninth-section:hover .con-logo-Ninth{
+    visibility:visible;
+}
+.team-name-Ninth{
+color: black;
+margin-top: 13px;
+font-size: 25px;
+z-index: 7;
+position: relative;  
+z-index: 2;
+}
+.team-role-Ninth{
+    letter-spacing: 1px;
+    color: gray;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 13px;
+    position: relative;
+    z-index: 2;
+}
+.div1-Ninth-section:hover .team-name-Ninth{
+color: white;
+}
+.div1-Ninth-section:hover .team-role-Ninth{
+color: rgb(12, 12, 176);
+}
+/* =====================end Ninth Section=====================   */
+/* =====================Start tenth Section=====================   */
+.div1-tenth-section{
+     width: 350px;
+    height: 500px;
+    border: 1px solid rgb(8, 8, 162);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    float: left;
+    margin-left: 40px;
+    margin-top: 50px;
+    position: relative;
+}
+.tenth-photo1,.tenth-photo2,.tenth-photo3{
+    height: 200px;
+    background-image: url(../Photo/16.jpg);
+    border-radius: 10px;
+    position: relative;
+    z-index: 2;
+}
+.tenth-photo2{
+    background-image: url(../Photo/17.jpg);
+}
+.tenth-photo3{
+    background-image: url(../Photo/18.jpg);
+}
+.ul-tenth{
+    text-decoration: none;
+}
+.ul-tenth li{
+    text-decoration: none;
+    display: inline-block;
+    margin:15px 10px;
+    font-weight: bold;
+}
+.logo-tenth{
+    color: rgb(11, 11, 226);
+    cursor: pointer;
+}
+.p-tenth{
+    color: rgb(154, 150, 150);
+    margin-top: 20px;
+    font-weight: bold;
+}
+.A-tenth{
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 40px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.div1-tenth-section::after{
+    content: "";
+    width: 100%;
+    height: 0px;
+    top: 0;
+    left: 0;
+    background-color: rgba(19, 19, 164, 0.2);
+    position: absolute;
+    transition: 0.3s ;
+    border-radius: 10px;
+    z-index: 1;
+}
+.div1-tenth-section:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.contant-tenth{
+    position: relative;
+    z-index: 2;
+}
+.div1-tenth-section:hover .p-tenth{
+    color: rgb(25, 3, 146);
+    transition: 0.3s ;
+}
+.div1-tenth-section:hover h3{
+    color: white;
+    transition: 0.3s ;
+}
+.div1-tenth-section:hover .ul-tenth{
+    color: rgb(25, 3, 146);
+    transition: 0.3s ;
+
+}
+/* =====================end tenth Section=====================   */
+/* =====================Start the end Section=====================   */
+.the-end-section{
+    width: 100%;
+    height: 50vh;
+    background-color: #d1d6ff;
+    text-align: center;
+    padding-top: 30px;
+}
+.photo-end{
+    width: 270px;
+    height: 180px;
+    background-image: url(../Photo/20.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: auto;
+}
+.ul-end{
+    list-style: none;
+    margin-top: 20px;
+}
+.ul-end li{
+    display: inline-block;
+}
+.logo-end {
+    width: auto;
+    height: 50px;
+    border-radius: 50%; 
+    background-color: #9da3fb;
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    line-height: 60px;
+    margin:10px;
+    border: 1px solid rgb(79, 79, 167);
+    padding: 7px 0;
+    cursor: pointer;
+}
+.logo-end:hover{
+    background-color: #6e77c7;
+    transition: 0.3s ;
+}
+/* =====================end the end Section=====================   */
+
